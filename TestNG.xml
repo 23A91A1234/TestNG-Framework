@@ -3,10 +3,9 @@
     <suite name="All Test Suite">
 <!--            <test verbose="2" preserve-order="true" name="Task1">-->
 <!--                <classes>-->
-<!--                    <class name="tests.login">-->
+<!--                    <class name="Day1.Task1.New">-->
 <!--                    <methods>-->
-<!--                        <include name="print"/>-->
-<!--                        <include name="aim"/>-->
+<!--                        <include name="arun"/>-->
 <!--                    </methods>-->
 <!--                    </class>-->
 <!--                </classes>-->
@@ -27,9 +26,24 @@
 <!--            </class>-->
 <!--        </classes>-->
 <!--    </test>-->
-    <test verbose="2" preserve-order="true" name="Task3-1">
+<!--    <test verbose="2" preserve-order="true" name="Task3-1">-->
+<!--        <classes>-->
+<!--            <class name="Day1.Task4.ex1"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--        <test verbose="2" preserve-order="true" name="Task3-1">&ndash;&gt;-->
+<!--            <parameter name="roll" value="23A91A1234"></parameter>-->
+<!--            <parameter name="password" value="Bhavana#123"></parameter>-->
+<!--&lt;!&ndash;            <parameter name="roll" value="23A91A1231"></parameter>&ndash;&gt;-->
+<!--            <classes>-->
+<!--                <class name="Day1.Task5.NewTest2"/>-->
+<!--            </classes>-->
+<!--        </test>-->
+    <test>
         <classes>
-            <class name="Day1.Task4.ex1"/>
+            <class name="">
+
+            </class>
         </classes>
     </test>
 </suite>
